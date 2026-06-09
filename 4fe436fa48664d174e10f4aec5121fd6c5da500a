@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "860fadba_e9053b02",
+        "filename": "BUILD",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000177
+      },
+      "writtenOn": "2026-06-09T09:11:43Z",
+      "side": 1,
+      "message": "Can you replace name attribute with plugin \u003d \"healthcheck-enterprise\", and then you would not need to pass \":healthcheck-enterprise__plugin\" below, right?",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 47
+      },
+      "revId": "4fe436fa48664d174e10f4aec5121fd6c5da500a",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
