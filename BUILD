@@ -1,10 +1,9 @@
 load(
-    "//tools/bzl:plugin.bzl",
-    "PLUGIN_DEPS",
-    "PLUGIN_TEST_DEPS",
+    "@com_googlesource_gerrit_bazlets//:gerrit_plugin.bzl",
     "gerrit_plugin",
+    "gerrit_plugin_test_util",
+    "gerrit_plugin_tests",
 )
-load("//tools/bzl:junit.bzl", "junit_tests")
 
 gerrit_plugin(
     name = "healthcheck-enterprise",
@@ -21,24 +20,8 @@ gerrit_plugin(
     ],
 )
 
-junit_tests(
-    name = "healthcheck-enterprise_tests",
-    srcs = glob(
-        [
-            "src/test/java/**/*Test.java",
-        ],
-        exclude = ["src/test/java/**/Abstract*.java"],
-    ),
-    resources = glob(["src/test/resources/**/*"]),
-    deps = [
-        ":healthcheck-enterprise__plugin_test_deps",
-        "//plugins/healthcheck",
-    ],
-)
-
-java_library(
-    name = "healthcheck-enterprise__plugin_test_deps",
-    testonly = 1,
+gerrit_plugin_test_util(
+    name = "healthcheck-enterprise__test_util",
     srcs = glob(
         ["src/test/java/**/*.java"],
         exclude = [
@@ -46,13 +29,21 @@ java_library(
             "src/test/java/**/*IT.java",
         ],
     ),
-    visibility = ["//visibility:public"],
-    exports = PLUGIN_DEPS + PLUGIN_TEST_DEPS + [
+    deps = [
         ":healthcheck-enterprise__plugin",
         "//plugins/healthcheck",
     ],
-    deps = PLUGIN_DEPS + PLUGIN_TEST_DEPS + [
-        ":healthcheck-enterprise__plugin",
+)
+
+gerrit_plugin_tests(
+    name = "healthcheck-enterprise_tests",
+    srcs = glob(
+        ["src/test/java/**/*Test.java"],
+        exclude = ["src/test/java/**/Abstract*.java"],
+    ),
+    plugin = "healthcheck-enterprise",
+    deps = [
+        ":healthcheck-enterprise__test_util",
         "//plugins/healthcheck",
     ],
 )
