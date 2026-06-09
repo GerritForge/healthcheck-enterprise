@@ -21,7 +21,9 @@ import com.google.gerrit.server.config.AllUsersName;
 import com.google.gerrit.server.config.PluginConfigFactory;
 import org.eclipse.jgit.errors.ConfigInvalidException;
 import org.eclipse.jgit.lib.Config;
+import org.junit.Ignore;
 
+@Ignore
 public class TestUtils {
 
   public static EnterpriseHealthCheckConfig enterpriseHealthCheckConfig(Config config) {
