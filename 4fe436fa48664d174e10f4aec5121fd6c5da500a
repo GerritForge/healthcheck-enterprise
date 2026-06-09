@@ -22,6 +22,30 @@
       },
       "revId": "4fe436fa48664d174e10f4aec5121fd6c5da500a",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa05c990_1879c32f",
+        "filename": "BUILD",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1020677
+      },
+      "writtenOn": "2026-06-09T09:21:43Z",
+      "side": 1,
+      "message": "mmh, if I remove the dep below I get\n```\nUse --sandbox_debug to see verbose messages from the sandbox and retain the sandbox build root for debugging\nplugins/healthcheck-enterprise/src/test/java/com/gerritforge/gerrit/plugins/healthcheck/enterprise/TestUtils.java:27: error: could not resolve EnterpriseHealthCheckConfig\n  public static EnterpriseHealthCheckConfig enterpriseHealthCheckConfig(Config config) {\n```\n\nEven with the plugin attribute.",
+      "parentUuid": "860fadba_e9053b02",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 47
+      },
+      "revId": "4fe436fa48664d174e10f4aec5121fd6c5da500a",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
