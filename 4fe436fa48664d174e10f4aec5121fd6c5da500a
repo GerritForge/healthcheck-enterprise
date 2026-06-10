@@ -46,6 +46,30 @@
       },
       "revId": "4fe436fa48664d174e10f4aec5121fd6c5da500a",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96d6a431_01cfe626",
+        "filename": "BUILD",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1020677
+      },
+      "writtenOn": "2026-06-10T13:57:52Z",
+      "side": 1,
+      "message": "@david.ostrovsky@gmail.com This suggestion doesn\u0027t seem to work, no",
+      "parentUuid": "aa05c990_1879c32f",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 47
+      },
+      "revId": "4fe436fa48664d174e10f4aec5121fd6c5da500a",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
