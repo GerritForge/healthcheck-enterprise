@@ -70,6 +70,30 @@
       },
       "revId": "4fe436fa48664d174e10f4aec5121fd6c5da500a",
       "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "129cad88_e3e7c343",
+        "filename": "BUILD",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000177
+      },
+      "writtenOn": "2026-06-11T03:56:31Z",
+      "side": 1,
+      "message": "Even better, I was enable to drop gerrit_plugin_test_util entirely:\n\nThe structural split into gerrit_plugin_test_util is only needed when:\n* The helper is consumed by multiple test targets (so it can\u0027t live next to one), or\n* The helper has different deps than the test target.\n\nNeither applies here — and neither applies in most plugins. So most healthcheck-enterprise-shaped BUILDs in the gerrit plugin ecosystem can be collapsed the same way.",
+      "parentUuid": "96d6a431_01cfe626",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 47
+      },
+      "revId": "4fe436fa48664d174e10f4aec5121fd6c5da500a",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
     }
   ]
 }
