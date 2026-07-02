@@ -12,11 +12,15 @@ gerrit_plugin(
     manifest_entries = [
         "Gerrit-PluginName: healthcheck-enterprise",
         "Gerrit-Module: com.gerritforge.gerrit.plugins.healthcheck.enterprise.EnterpriseModule",
-        "Gerrit-HttpModule: com.googlesource.gerrit.plugins.healthcheck.HttpModule",
+        "Gerrit-HttpModule: com.gerritforge.gerrit.plugins.bsl.HttpModule",
         "Gerrit-ApiModule: com.googlesource.gerrit.plugins.healthcheck.HealthCheckExtensionApiModule",
     ],
     resources = glob(["src/main/resources/**/*"]),
     deps = [
+<<<<<<< PATCH SET (72d5a968488395609351c1fd593576ba173b0112 Redirect admin users to GerritForge's BSL awareness page)
+        "//plugins/gerrit-bsl-license",
+=======
+>>>>>>> BASE      (d68fe3861c3ee5c10f210232bf08ece8c9eecc17 Merge branch 'stable-3.13')
         "//plugins/healthcheck",
     ],
 )
