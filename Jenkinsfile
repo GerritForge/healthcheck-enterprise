@@ -1,1 +1,2 @@
-pluginPipeline(extraPlugins: ['healthcheck'])
+pluginPipeline(extraPlugins: ['healthcheck'],
+               extraGhRepos: ['gerrit-bsl-license'])
