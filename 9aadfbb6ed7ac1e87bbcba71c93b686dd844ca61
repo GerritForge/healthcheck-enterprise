@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2e04849_4a4c670e",
+        "filename": "BUILD",
+        "patchSetId": 6
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000000
+      },
+      "writtenOn": "2026-07-04T00:06:00Z",
+      "side": 1,
+      "message": "This is wrong: we need to combine the HttpModule\u0027s bindings with the existing healthcheck\u0027s HttpModule and make a brand-new module class.",
+      "revId": "9aadfbb6ed7ac1e87bbcba71c93b686dd844ca61",
+      "serverId": "d5d70762-12d0-45a1-890d-524b12d3f735"
+    }
+  ]
+}
