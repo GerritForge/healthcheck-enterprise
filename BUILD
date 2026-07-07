@@ -12,11 +12,12 @@ gerrit_plugin(
     manifest_entries = [
         "Gerrit-PluginName: healthcheck-enterprise",
         "Gerrit-Module: com.gerritforge.gerrit.plugins.healthcheck.enterprise.EnterpriseModule",
-        "Gerrit-HttpModule: com.googlesource.gerrit.plugins.healthcheck.HttpModule",
+        "Gerrit-HttpModule: com.gerritforge.gerrit.plugins.healthcheck.enterprise.EnterpriseHttpModule",
         "Gerrit-ApiModule: com.googlesource.gerrit.plugins.healthcheck.HealthCheckExtensionApiModule",
     ],
     resources = glob(["src/main/resources/**/*"]),
     deps = [
+        "//plugins/gerrit-bsl-license",
         "//plugins/healthcheck",
     ],
 )
